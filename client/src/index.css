@@ -1,0 +1,677 @@
+:root {
+  /* Color Palette - Premium & Vibrant */
+  --primary: #4F46E5;
+  /* Indigo 600 */
+  --primary-hover: #4338CA;
+  --secondary: #EC4899;
+  /* Pink 500 */
+  --accent: #8B5CF6;
+  /* Violet 500 */
+
+  --background: #0F172A;
+  /* Slate 900 */
+  --surface: #1E293B;
+  /* Slate 800 */
+  --surface-hover: #334155;
+
+  --text-main: #F8FAFC;
+  --text-muted: #94A3B8;
+
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Spacing & Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--background);
+  color: var(--text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: white;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(79, 70, 229, 0.4);
+}
+
+.card {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--surface-hover);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Uber Style Booking Card */
+.uber-card {
+  background: rgba(15, 23, 42, 0.95);
+  /* Using our dark theme background instead of #111 for consistency */
+  color: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  /* Responsive width */
+  animation: slideUp 0.4s ease;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.uber-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.status.confirmed {
+  background: #F59E0B;
+  color: black;
+}
+
+/* Orange */
+.status.arriving {
+  background: #3B82F6;
+  color: white;
+}
+
+/* Blue */
+.status.on_trip {
+  background: #10B981;
+  color: white;
+}
+
+/* Green */
+.status.completed {
+  background: #64748B;
+  color: white;
+}
+
+/* Gray */
+
+.driver-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.driver-section h3 {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+}
+
+.trip-info {
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+
+.trip-info p {
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.progress-line {
+  height: 6px;
+  background: #334155;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+#progressBar {
+  height: 100%;
+  width: 10%;
+  background: #00ff88;
+  border-radius: 5px;
+  transition: width 0.5s ease-in-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-out {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: all 0.5s ease;
+  pointer-events: none;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.success-message-animate {
+  animation: slideDown 0.5s ease forwards;
+}
+
+.payment-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: var(--surface);
+  padding: 32px;
+  border-radius: var(--radius-xl);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  z-index: 9999;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 800;
+  border: 2px solid var(--success);
+  animation: slideUp 0.3s ease;
+}
+
+/* Advanced Auth Styles */
+.strength-meter {
+  height: 4px;
+  width: 100%;
+  background: #334155;
+  border-radius: 2px;
+  margin-top: -4px;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+
+.strength-bar {
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.password-container {
+  position: relative;
+  width: 100%;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: #94a3b8;
+  z-index: 5;
+  padding: 4px;
+}
+
+.otp-container {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.otp-input {
+  width: 40px;
+  height: 50px;
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: white;
+}
+
+.profile-upload-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.profile-preview {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #38bdf8;
+  margin-bottom: 8px;
+  background: #334155;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.file-input-label {
+  font-size: 0.8rem;
+  color: #38bdf8;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.google-btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1px solid #334155;
+  background: white;
+  color: #1e293b;
+  font-size: 0.9rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.google-btn-inner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Flight Booking Styles - MakeMyTrip Inspired */
+.flight-container {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  margin-bottom: 24px;
+}
+
+.flight-search-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.trip-type-selector {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.trip-type-selector label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text-muted);
+  transition: color 0.2s;
+}
+
+.trip-type-selector input:checked+span {
+  color: var(--primary);
+}
+
+.flight-input-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.flight-input-row.details {
+  grid-template-columns: 2fr 1.5fr;
+}
+
+.flight-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.flight-input-group label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.flight-field {
+  padding: 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.2);
+  color: white;
+  width: 100%;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.flight-field:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+.flight-card {
+  background: rgba(15, 23, 42, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.flight-card:hover {
+  transform: translateY(-2px);
+  background: rgba(15, 23, 42, 0.8);
+  border-color: var(--primary);
+}
+
+.airline-info {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.airline-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.flight-times {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.flight-duration {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.flight-price-section {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.flight-price {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--success);
+}
+
+.book-btn-flight {
+  background: var(--primary);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.book-btn-flight:hover {
+  background: var(--primary-hover);
+  transform: scale(1.05);
+}
+
+.service-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 4px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: var(--radius-md);
+}
+
+.service-tabs button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 600;
+  color: var(--text-muted);
+  transition: all 0.2s;
+}
+
+.service-tabs button.active {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
+}
+
+/* Ticket Card Styles */
+.ticket-card,
+#flight-ticket-capture {
+  background: white !important;
+  color: #1e293b;
+  padding: 30px;
+  border-radius: var(--radius-lg);
+  margin-top: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  border: 4px solid var(--primary);
+  animation: slideUp 0.5s ease;
+  background-image: radial-gradient(circle at 2px 2px, #f1f5f9 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+.ticket-header {
+  border-bottom: 2px dashed #cbd5e1;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ticket-header h2 {
+  color: var(--primary);
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.ticket-status-stamp {
+  border: 3px solid var(--success);
+  color: var(--success);
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-weight: 900;
+  transform: rotate(-10deg);
+  text-transform: uppercase;
+}
+
+.ticket-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.ticket-info-group label {
+  display: block;
+  font-size: 0.75rem;
+  color: #64748b;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.ticket-info-group span {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.download-ticket-btn {
+  width: 100%;
+  background: #0f172a;
+  color: white;
+  padding: 14px;
+  border-radius: var(--radius-md);
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.2s;
+}
+
+.download-ticket-btn:hover {
+  background: var(--primary);
+  transform: translateY(-2px);
+}
+
+/* PDF Capture Mode - Forces deep black text for high-contrast downloads */
+.pdf-mode,
+.pdf-mode h1,
+.pdf-mode h2,
+.pdf-mode h3,
+.pdf-mode p,
+.pdf-mode span,
+.pdf-mode label {
+  color: #000000 !important;
+  opacity: 1 !important;
+}
+
+.pdf-mode .ticket-info-group label {
+  font-weight: 900 !important;
+}
+
+.pdf-mode .ticket-status-stamp {
+  border-color: #000000 !important;
+}
+
+/* Leaflet Routing Machine - High Contrast Directions */
+.leaflet-routing-container {
+  background-color: white !important;
+  color: #000000 !important;
+  padding: 15px !important;
+  border-radius: var(--radius-md) !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3) !important;
+  max-height: 300px !important;
+  overflow-y: auto !important;
+  border: 2px solid var(--primary) !important;
+}
+
+.leaflet-routing-alt {
+  background-color: white !important;
+  color: #000000 !important;
+  padding: 10px !important;
+  border-bottom: 1px solid #e2e8f0 !important;
+}
+
+.leaflet-routing-alt:hover {
+  background-color: #f8fafc !important;
+}
+
+.leaflet-routing-instruction-text {
+  color: #000000 !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+}
+
+.leaflet-routing-geocoders input {
+  background-color: #f1f5f9 !important;
+  color: #000000 !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+.leaflet-routing-add-waypoint {
+  display: none !important;
+  /* Keep UI clean */
+}

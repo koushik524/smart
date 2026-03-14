@@ -1,0 +1,92 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    color: white;
+    padding: 12px 30px;
+    height: 70px; /* Fixed height for layout calculations */
+    position: relative;
+    z-index: 1000; /* Ensure it stays above the map */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-logo {
+    text-decoration: none;
+    color: white;
+}
+
+.navbar-logo h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.menu {
+    display: flex;
+    gap: 10px;
+}
+
+.menu button {
+    margin: 0 5px;
+    padding: 10px 20px;
+    border: none;
+    background: #333;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.menu button:hover {
+    background: #444;
+}
+
+.menu button.active {
+    background: #8b5cf6; /* Primary brand color */
+    box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+}
+
+.user-menu {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.welcome-text {
+    font-weight: 500;
+    color: #e2e8f0;
+}
+
+.login-btn {
+    padding: 8px 20px;
+    border: none;
+    background: #8b5cf6;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.login-btn:hover {
+    background: #7c3aed;
+}
+
+.logout-btn {
+    background: #ef4444;
+}
+
+.logout-btn:hover {
+    background: #dc2626;
+}

@@ -1,0 +1,490 @@
+{
+  "users": [
+    {
+      "username": "testuser_py",
+      "password": "password123",
+      "role": "user"
+    },
+    {
+      "username": "koushik",
+      "password": "ko@123",
+      "role": "user"
+    },
+    {
+      "username": "koushik12",
+      "password": "ko@12",
+      "role": "user"
+    },
+    {
+      "username": "testuser_auth",
+      "password": "password123",
+      "role": "user"
+    },
+    {
+      "username": "testuser_booking",
+      "password": "password123",
+      "role": "user"
+    },
+    {
+      "username": "testuser_book",
+      "password": "password123",
+      "role": "user"
+    },
+    {
+      "username": "koushik@12",
+      "password": "ko@1234",
+      "role": "user"
+    },
+    {
+      "username": "driver@test.com",
+      "email": "driver@test.com",
+      "name": "Test Driver",
+      "phone": "1234567890",
+      "password": "password123",
+      "role": "driver"
+    },
+    {
+      "username": "23eg105h33@anurag.edu.in",
+      "email": "23eg105h33@anurag.edu.in",
+      "name": "koushik",
+      "phone": "8919028376",
+      "password": "koushik@9090",
+      "role": "driver"
+    },
+    {
+      "username": "test@example.com",
+      "email": "test@example.com",
+      "name": "Test User",
+      "phone": "1234567890",
+      "password": "newpassword456",
+      "role": "user",
+      "otp": "563587",
+      "is_verified": false,
+      "profile_image": null,
+      "reset_token": null,
+      "reset_expiry": null
+    },
+    {
+      "username": "23eg105h003@anurag.edu.in",
+      "email": "23eg105h003@anurag.edu.in",
+      "name": "koushik",
+      "phone": "8919028376",
+      "password": "Kou@123",
+      "role": "user",
+      "otp": "789868",
+      "is_verified": false,
+      "profile_image": null
+    },
+    {
+      "username": "23eg105h03@anurag.edu.in",
+      "email": "23eg105h03@anurag.edu.in",
+      "name": "koushik",
+      "phone": "8919028376",
+      "password": "Kou@123",
+      "role": "user",
+      "otp": "519278",
+      "is_verified": false,
+      "profile_image": null
+    }
+  ],
+  "hotels": [
+    {
+      "id": 1,
+      "name": "Grand Plaza Hotel",
+      "price": 120,
+      "rating": 4.5,
+      "lat": 51.505,
+      "lon": -0.09,
+      "image": "https://placehold.co/600x400/4F46E5/FFF?text=Grand+Plaza"
+    },
+    {
+      "id": 2,
+      "name": "Cozy Stay Inn",
+      "price": 85,
+      "rating": 4.2,
+      "lat": 51.51,
+      "lon": -0.1,
+      "image": "https://placehold.co/600x400/EC4899/FFF?text=Cozy+Stay"
+    },
+    {
+      "id": 3,
+      "name": "Luxury Suites",
+      "price": 250,
+      "rating": 4.9,
+      "lat": 51.515,
+      "lon": -0.08,
+      "image": "https://placehold.co/600x400/8B5CF6/FFF?text=Luxury+Suites"
+    },
+    {
+      "name": "Pythonic Inn",
+      "price": 99,
+      "rating": 5.0,
+      "image": "https://via.placeholder.com/150",
+      "id": 4
+    },
+    {
+      "name": "Pythonic Inn",
+      "price": 99,
+      "rating": 5.0,
+      "image": "https://via.placeholder.com/150",
+      "id": 5
+    }
+  ],
+  "transport_options": [
+    {
+      "type": "Cab",
+      "price_est": 15,
+      "time_est": "15 mins",
+      "icon": "\u00f0\u0178\u0161\u2014"
+    },
+    {
+      "type": "Bus",
+      "price_est": 3,
+      "time_est": "35 mins",
+      "icon": "\u00f0\u0178\u0161\u0152"
+    },
+    {
+      "type": "Train",
+      "price_est": 8,
+      "time_est": "25 mins",
+      "icon": "\u00f0\u0178\u0161\u2020"
+    }
+  ],
+  "bookings": [
+    {
+      "booking_id": 1770358896,
+      "cab_id": 101,
+      "user_id": "testscript",
+      "status": "confirmed",
+      "timestamp": "Fri Feb  6 11:51:36 2026"
+    },
+    {
+      "booking_id": 1770961829,
+      "cab_id": 101,
+      "user_id": "testuser_auth",
+      "status": "confirmed",
+      "timestamp": "Fri Feb 13 11:20:29 2026"
+    },
+    {
+      "booking_id": 103,
+      "user_id": "testuser_booking",
+      "cab_id": 202,
+      "source": "Test City A",
+      "destination": "Test City B",
+      "price": "500",
+      "mode": "car",
+      "status": "cancelled",
+      "timestamp": "2026-02-13 11:29:44"
+    },
+    {
+      "booking_id": 104,
+      "user_id": "testuser_book",
+      "cab_id": 101,
+      "source": "A",
+      "destination": "B",
+      "price": "100",
+      "mode": "car",
+      "status": "confirmed",
+      "timestamp": "2026-02-20 10:07:17"
+    },
+    {
+      "booking_id": 105,
+      "user_id": "koushik@12",
+      "cab_id": 102,
+      "source": "Venkatapur Road",
+      "destination": "tupran",
+      "price": "$14",
+      "mode": "car",
+      "status": "confirmed",
+      "timestamp": "2026-02-20 10:10:36"
+    },
+    {
+      "booking_id": 106,
+      "user_id": "koushik@12",
+      "cab_id": 102,
+      "source": "Venkatapur Road",
+      "destination": "tupran",
+      "price": "$14",
+      "mode": "car",
+      "status": "confirmed",
+      "timestamp": "2026-02-20 10:10:52"
+    },
+    {
+      "booking_id": 107,
+      "user_id": "koushik@12",
+      "cab_id": 103,
+      "source": "Venkatapur Road",
+      "destination": "tupran",
+      "price": "$12",
+      "mode": "car",
+      "status": "confirmed",
+      "timestamp": "2026-02-20 10:11:14"
+    },
+    {
+      "booking_id": 108,
+      "user_id": "testuser_book",
+      "cab": {
+        "id": 101,
+        "driver": "John Doe",
+        "model": "Toyota Prius",
+        "rating": 4.8,
+        "eta": "2 mins",
+        "price": 15
+      },
+      "source": "A",
+      "destination": "B",
+      "distance": null,
+      "duration": null,
+      "total_price": "100",
+      "status": "confirmed",
+      "timestamp": "2026-02-20 10:18:09"
+    },
+    {
+      "booking_id": 109,
+      "user_id": "koushik@12",
+      "cab": {
+        "id": 101,
+        "driver": "John Doe",
+        "model": "Toyota Prius",
+        "rating": 4.8,
+        "eta": "2 mins",
+        "price": 15
+      },
+      "source": "Venkatapur Road",
+      "destination": "goa",
+      "distance": null,
+      "duration": null,
+      "total_price": "$15",
+      "status": "confirmed",
+      "timestamp": "2026-02-20 10:21:40"
+    },
+    {
+      "booking_id": 110,
+      "user_id": "koushik@12",
+      "cab": {
+        "id": 102,
+        "driver": "Jane Smith",
+        "model": "Honda Civic",
+        "rating": 4.9,
+        "eta": "5 mins",
+        "price": 14
+      },
+      "source": "Venkatapur Road",
+      "destination": "goa",
+      "distance": null,
+      "duration": null,
+      "total_price": "$14",
+      "status": "confirmed",
+      "timestamp": "2026-02-20 10:22:22"
+    },
+    {
+      "booking_id": 111,
+      "user_id": "testuser_book",
+      "cab": {
+        "id": 101,
+        "driver": "John Doe",
+        "model": "Toyota Prius",
+        "rating": 4.8,
+        "eta": "2 mins",
+        "price": 15
+      },
+      "source": "A",
+      "destination": "B",
+      "distance": null,
+      "duration": null,
+      "total_price": "100",
+      "status": "confirmed",
+      "timestamp": "2026-02-20 10:23:42"
+    },
+    {
+      "booking_id": 112,
+      "user_id": "koushik@12",
+      "cab": {
+        "id": 101,
+        "driver": "John Doe",
+        "model": "Toyota Prius",
+        "rating": 4.8,
+        "eta": "2 mins",
+        "price": 15
+      },
+      "source": "Venkatapur Road",
+      "destination": "goa",
+      "distance": null,
+      "duration": null,
+      "total_price": "$15",
+      "status": "confirmed",
+      "timestamp": "2026-02-20 10:24:49"
+    },
+    {
+      "booking_id": 113,
+      "user_id": "koushik@12",
+      "cab": {
+        "id": 101,
+        "driver": "John Doe",
+        "model": "Toyota Prius",
+        "rating": 4.8,
+        "eta": "2 mins",
+        "price": 15
+      },
+      "source": "Venkatapur Road",
+      "destination": "goa",
+      "distance": null,
+      "duration": null,
+      "total_price": "$15",
+      "status": "completed",
+      "timestamp": "2026-02-20 10:25:22"
+    },
+    {
+      "booking_id": 114,
+      "user_id": "koushik@12",
+      "cab": {
+        "id": 101,
+        "driver": "John Doe",
+        "model": "Toyota Prius",
+        "rating": 4.8,
+        "eta": "2 mins",
+        "price": 15
+      },
+      "source": "Venkatapur Road",
+      "destination": "goa",
+      "distance": null,
+      "duration": null,
+      "total_price": "$15",
+      "status": "completed",
+      "timestamp": "2026-02-20 10:32:59"
+    },
+    {
+      "booking_id": 115,
+      "user_id": "koushik@12",
+      "cab": {
+        "id": 101,
+        "driver": "John Doe",
+        "model": "Toyota Prius",
+        "rating": 4.8,
+        "eta": "2 mins",
+        "price": 15
+      },
+      "source": "Venkatapur Road",
+      "destination": "goa",
+      "distance": null,
+      "duration": null,
+      "total_price": "$15",
+      "status": "completed",
+      "timestamp": "2026-02-20 13:14:28"
+    },
+    {
+      "booking_id": 116,
+      "user_id": "koushik@12",
+      "cab": {
+        "id": 101,
+        "driver": "John Doe",
+        "model": "Toyota Prius",
+        "rating": 4.8,
+        "eta": "2 mins",
+        "price": 15
+      },
+      "source": "Anurag University",
+      "destination": "goa",
+      "distance": null,
+      "duration": null,
+      "total_price": "$15",
+      "status": "confirmed",
+      "timestamp": "2026-02-20 14:35:14"
+    },
+    {
+      "booking_id": 117,
+      "user_id": "koushik@12",
+      "cab": {
+        "id": 102,
+        "driver": "Jane Smith",
+        "model": "Honda Civic",
+        "rating": 4.9,
+        "eta": "5 mins",
+        "price": 14
+      },
+      "source": "Anurag University",
+      "destination": "goa",
+      "distance": null,
+      "duration": null,
+      "total_price": "$14",
+      "status": "on_trip",
+      "timestamp": "2026-02-20 14:35:53"
+    },
+    {
+      "booking_id": 118,
+      "user_id": "koushik@12",
+      "cab": {
+        "id": 102,
+        "driver": "Jane Smith",
+        "model": "Honda Civic",
+        "rating": 4.9,
+        "eta": "5 mins",
+        "price": 14
+      },
+      "source": "Anurag University",
+      "destination": "london",
+      "distance": null,
+      "duration": null,
+      "total_price": "$14",
+      "status": "completed",
+      "timestamp": "2026-02-20 14:40:18"
+    },
+    {
+      "booking_id": 119,
+      "user_id": "koushik@12",
+      "cab": {
+        "id": 101,
+        "driver": "John Doe",
+        "model": "Toyota Prius",
+        "rating": 4.8,
+        "eta": "2 mins",
+        "price": 15
+      },
+      "source": "Anurag University",
+      "destination": "london",
+      "distance": null,
+      "duration": null,
+      "total_price": "$15",
+      "status": "cancelled",
+      "timestamp": "2026-02-20 14:53:07"
+    },
+    {
+      "booking_id": 120,
+      "user_id": "koushik@12",
+      "cab": {
+        "id": 101,
+        "driver": "John Doe",
+        "model": "Toyota Prius",
+        "rating": 4.8,
+        "eta": "2 mins",
+        "price": 15
+      },
+      "source": "Anurag University",
+      "destination": "london",
+      "distance": null,
+      "duration": null,
+      "total_price": "$15",
+      "status": "cancelled",
+      "timestamp": "2026-02-20 14:58:58"
+    },
+    {
+      "booking_id": 121,
+      "user_id": "koushik@12",
+      "cab": {
+        "id": 101,
+        "driver": "John Doe",
+        "model": "Toyota Prius",
+        "rating": 4.8,
+        "eta": "2 mins",
+        "price": 15
+      },
+      "source": "Anurag University",
+      "destination": "london",
+      "distance": null,
+      "duration": null,
+      "total_price": "$15",
+      "status": "cancelled",
+      "timestamp": "2026-02-20 15:06:04"
+    }
+  ]
+}
